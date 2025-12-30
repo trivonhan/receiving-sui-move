@@ -1,0 +1,16 @@
+{
+	"name": "receiving-tests",
+	"version": "1.0.0",
+	"description": "TypeScript tests for Sui receiving module",
+	"scripts": {
+		"test": "ts-node scripts/receiving.test.ts",
+		"setup": "ts-node scripts/receiving.test.ts"
+	},
+	"dependencies": {
+		"@mysten/sui": "^1.14.0",
+		"ts-node": "^10.9.2"
+	},
+	"devDependencies": {
+		"typescript": "^5.3.3"
+	}
+}
